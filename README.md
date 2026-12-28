@@ -24,6 +24,14 @@
 
 </div>
 
+## About this fork
+
+This is a fork maintained by [Ronee Medhi](https://productbyronee.me) for reference and evaluation. It is kept here to follow upstream work on a swarm intelligence engine for prediction. All credit for the original project goes to its upstream authors, and the upstream documentation in this README is preserved as published.
+
+- Upstream repository: [https://github.com/666ghj/MiroFish](https://github.com/666ghj/MiroFish)
+- Portfolio: [productbyronee.me](https://productbyronee.me)
+- Licence: upstream AGPL-3.0 licence, see [LICENSE](LICENSE)
+
 ## ⚡ Overview
 
 **MiroFish** is a next-generation AI prediction engine powered by multi-agent technology. By extracting seed information from the real world (such as breaking news, policy drafts, or financial signals), it automatically constructs a high-fidelity parallel digital world. Within this space, thousands of intelligent agents with independent personalities, long-term memory, and behavioral logic freely interact and undergo social evolution. You can inject variables dynamically from a "God's-eye view" to precisely deduce future trajectories — **rehearse the future in a digital sandbox, and win decisions after countless simulations**.
